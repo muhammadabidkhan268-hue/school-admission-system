@@ -1,0 +1,24 @@
+<svg width="320" height="320" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="320" rx="28" fill="white"/>
+  <text x="160" y="52" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#133F6E">Mianwali</text>
+  <text x="160" y="94" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="800" fill="#133F6E">EDU</text>
+  <text x="236" y="94" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="800" fill="#F7941D">Hub</text>
+
+  <path d="M160 121L221 140L160 159L99 140L160 121Z" fill="#133F6E"/>
+  <path d="M109 195C122 175 136 166 151 160V212C130 206 117 201 109 195Z" fill="#F7B500"/>
+  <path d="M211 195C198 175 184 166 169 160V212C190 206 203 201 211 195Z" fill="#E63B2E"/>
+  <path d="M128 184C138 165 149 156 160 151V223C144 213 134 201 128 184Z" fill="#F7941D"/>
+  <path d="M192 184C182 165 171 156 160 151V223C176 213 186 201 192 184Z" fill="#2D9CDB"/>
+  <path d="M145 180C151 165 156 158 160 154C164 158 169 165 175 180C170 195 166 205 160 214C154 205 150 195 145 180Z" fill="#7AC943"/>
+
+  <circle cx="128" cy="174" r="7" fill="#F7941D"/>
+  <circle cx="160" cy="168" r="7" fill="#7AC943"/>
+  <circle cx="192" cy="174" r="7" fill="#2D9CDB"/>
+
+  <path d="M91 222L97 191H107L102 214C118 210 135 210 151 214L160 224L169 214C185 210 202 210 218 214L213 191H223L229 222C206 216 183 216 160 221C137 216 114 216 91 222Z" fill="#133F6E"/>
+  <path d="M97 214L102 183H111L107 207C122 204 137 204 151 208L160 218L169 208C183 204 198 204 213 207L209 183H218L223 214C202 209 181 209 160 214C139 209 118 209 97 214Z" fill="#2D72A8"/>
+  <path d="M102 207L107 176H116L112 200C125 198 138 198 151 201L160 210L169 201C182 198 195 198 208 200L204 176H213L218 207C199 203 179 203 160 207C141 203 121 203 102 207Z" fill="#4E99C7"/>
+
+  <text x="160" y="262" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="800" letter-spacing="2" fill="#F7941D">SCHOOL ADMISSION</text>
+  <text x="160" y="286" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" letter-spacing="5" fill="#133F6E">SYSTEM</text>
+</svg>
